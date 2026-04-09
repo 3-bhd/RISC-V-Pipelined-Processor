@@ -103,5 +103,3 @@ vvp cpu_sim
 - **Muhammad Yasser Elghazaly** — [@my612](https://github.com/my612)
 
 The American University in Cairo — Computer Architecture Course
-
-The American University in Cairo — Computer Architecture Course
