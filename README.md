@@ -100,5 +100,8 @@ vvp cpu_sim
 ## Authors
 
 - **Omar Abdelhady** — [@3-bhd](https://github.com/3-bhd)
+- **Muhammad Yasser Elghazaly** — [@my612](https://github.com/my612)
+
+The American University in Cairo — Computer Architecture Course
 
 The American University in Cairo — Computer Architecture Course
